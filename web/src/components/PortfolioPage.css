@@ -347,7 +347,7 @@ body::before {
   grid-template-columns: minmax(0, 0.92fr) minmax(320px, 1.08fr);
   gap: 24px;
   align-items: center;
-  padding: 54px 0 36px;
+  padding: 4px 0 28px;
 }
 
 .firm .cta {
@@ -1232,7 +1232,7 @@ body::before {
 
   .hero-stage .hero {
     gap: 8px;
-    padding-top: 28px;
+    padding-top: 12px;
   }
 
   .world {
