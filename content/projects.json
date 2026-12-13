@@ -1,181 +1,102 @@
 {
   "label": "Proyectos",
-  "title": "Soluciones desarrolladas para resolver problemas reales",
-  "intro": "Cada proyecto nace de una necesidad concreta: optimizar procesos, automatizar tareas y facilitar el trabajo de las personas. Desde turnos de muelle, conciliación bancaria y control de stock hasta aplicaciones de escritorio, acceso a cámaras y herramientas móviles, mi enfoque está puesto en crear software confiable, intuitivo y preparado para crecer.",
+  "title": "Proyectos hechos para usarse.",
+  "intro": "Cada proyecto parte de una necesidad concreta y toma su propia forma: desde aplicaciones de escritorio hasta sistemas para organizar ventas, stock y tareas.",
   "projects": [
     {
-      "id": "turnero",
-      "title": "Turnero de muelles",
-      "summary": "Sistema de turnos con panel de la empresa y panel del proveedor. Asigna el turno según el muelle libre, el tipo de carga y el transporte, y respeta la condición de pago y el presupuesto semanal.",
-      "description": "Dos interfaces para operar la misma cola de turnos: la empresa administra muelles, tipos de carga, transporte y el presupuesto de la semana; el proveedor pide el turno desde su panel. El sistema asigna el cupo según el muelle disponible para ese tipo de carga y de transporte. También tiene en cuenta la condición de pago de cada proveedor —por ejemplo, a 15 días u otro plazo— y cuánto presupuesto queda esa semana, para no comprometer más de lo que la empresa puede absorber.",
-      "stack": [
-        "React",
-        "Java",
-        "Spring Boot",
-        "SQL"
-      ],
+      "id": "studio-live",
+      "title": "Studio Live",
+      "category": "Aplicación de escritorio",
+      "summary": "Un estudio multicámara que conecta celulares como cámaras y permite grabar cada toma y armar una producción desde una sola consola.",
+      "description": "Estudio multicámara local: celulares como cámaras por WebRTC, grabación ISO por pista y mezcla en programa, con archivos o en vivo.",
+      "stack": ["Electron", "React", "Capacitor"],
       "demoUrl": "",
       "repoUrl": "",
       "featured": true,
       "order": 1,
-      "images": []
+      "images": ["images/multicam-1.png", "images/multicam-2.png"],
+      "image": "images/multicam-1.png"
     },
     {
-      "id": "camaras",
-      "title": "App de cámaras",
-      "summary": "App móvil que se conecta a una plataforma central de cámaras y desde ahí accede a las cámaras, aunque cada una use un software distinto.",
-      "description": "Aplicación móvil de consulta de cámaras. No habla con cada equipo por separado: se conecta a un sistema central, una plataforma de cámaras, y desde ahí accede a las imágenes. Esa plataforma integra distintos softwares de videovigilancia, de modo que la app tiene un solo punto de acceso aunque las cámaras provengan de fabricantes diferentes.",
-      "stack": [
-        "Capacitor",
-        "Android"
-      ],
+      "id": "catalogo-productos",
+      "title": "Catálogo de productos",
+      "category": "Web · Gestión comercial",
+      "summary": "Un catálogo online para descubrir productos y preparar pedidos por WhatsApp, acompañado por herramientas para administrar ventas y stock.",
+      "description": "Catálogo web con pedidos por WhatsApp y herramientas de escritorio y móvil para administrar productos, stock y pedidos.",
+      "stack": ["React", "Electron", "Vite"],
       "demoUrl": "",
       "repoUrl": "",
       "featured": true,
       "order": 2,
-      "images": []
-    },
-    {
-      "id": "vinosderemate",
-      "title": "Vinos de Remate",
-      "summary": "Catálogo web con pedidos por WhatsApp y panel Electron para stock y pedidos: el stock se descuenta solo en la página. Incluye Gemini para completar fichas de producto y quitado automático de fondo en fotos.",
-      "description": "Solución completa de catálogo y venta: la web pública permite armar el pedido y enviarlo por WhatsApp. Una plataforma de escritorio en Electron gestiona stock y pedidos, sincronizando y descontando automáticamente el inventario publicado. Integración con Gemini para completar información de productos y herramienta de remoción automática de fondo para preparar imágenes de publicación.",
-      "stack": [
-        "Electron",
-        "React",
-        "Vite",
-        "Gemini AI",
-        "WhatsApp"
-      ],
-      "demoUrl": "https://vinosderemate.netlify.app/",
-      "repoUrl": "",
-      "featured": true,
-      "order": 3,
-      "images": [
-        "images/vinosderemate-1.png",
-        "images/vinosderemate-2.png"
-      ],
+      "images": ["images/vinosderemate-1.png", "images/vinosderemate-2.png"],
       "image": "images/vinosderemate-1.png"
     },
     {
-      "id": "conciliacion",
-      "title": "Conciliación bancaria",
-      "summary": "Sistema empresarial para cruzar movimientos bancarios y asientos contables, reduciendo errores manuales y acelerando el cierre diario.",
-      "description": "Plataforma de conciliación bancaria orientada a operaciones reales de empresa: importación de extractos, matching de movimientos, alertas de diferencias y reportes para el área financiera.",
-      "stack": [
-        "Java",
-        "Spring Boot",
-        "SQL",
-        "React"
-      ],
+      "id": "ebano-stylo",
+      "title": "Ébano Stylo",
+      "category": "Catálogo web",
+      "summary": "Una vidriera digital para presentar muebles con una identidad cuidada y facilitar la consulta de productos.",
+      "description": "Catálogo estático con administración de productos e imágenes, preparado para publicar contenido y recibir consultas.",
+      "stack": ["JavaScript", "CSS", "Netlify"],
+      "demoUrl": "",
+      "repoUrl": "",
+      "featured": true,
+      "order": 3,
+      "images": []
+    },
+    {
+      "id": "aula-media",
+      "title": "Aula Media",
+      "category": "Aplicación de escritorio",
+      "summary": "Una herramienta para que docentes preparen videos, audio y subtítulos para sus clases y los encuentren ordenados, incluso sin conexión.",
+      "description": "Aplicación de escritorio para descargar videos, audio y subtítulos, con recorte opcional y organización por carpetas.",
+      "stack": ["Electron", "JavaScript"],
       "demoUrl": "",
       "repoUrl": "",
       "featured": true,
       "order": 4,
-      "images": []
+      "images": ["images/aulamedia-1.png", "images/aulamedia-2.png"],
+      "image": "images/aulamedia-1.png"
     },
     {
-      "id": "stock",
-      "title": "ControlStock",
-      "summary": "Plataforma de inventario con dispositivos celulares para cargar, consultar y sincronizar stock en tiempo real desde el depósito o el piso de venta.",
-      "description": "Sistema de control de stock e inventario con app móvil (Capacitor) para operarios: altas, bajas, transferencias y consultas en campo, conectadas a un backend centralizado.",
-      "stack": [
-        "React",
-        "Capacitor",
-        "Java",
-        "SQL"
-      ],
+      "id": "maic-mobile",
+      "title": "MAIC Mobile",
+      "category": "Aplicación móvil",
+      "summary": "Una aplicación móvil para acercar MAIC al teléfono, con modo de demostración y conexión con el servidor del sistema.",
+      "description": "Cliente móvil para Android e iOS que se comunica con MAIC Server.",
+      "stack": ["Flutter", "Android", "iOS"],
       "demoUrl": "",
       "repoUrl": "",
       "featured": true,
       "order": 5,
-      "images": [
-        "images/stock-1.png",
-        "images/stock-2.png",
-        "images/stock-3.png"
-      ],
-      "image": "images/stock-1.png"
+      "images": []
     },
     {
-      "id": "multicam",
-      "title": "Studio Live",
-      "summary": "App de escritorio tipo estudio de grabación: filma con varios celulares a la vez y coordina tomas multicámara desde una sola consola.",
-      "description": "Plataforma Electron para dirigir una sesión multicámara usando smartphones como cámaras. Control centralizado de grabación, sincronización y flujo de trabajo pensado para producción ágil.",
-      "stack": [
-        "Electron",
-        "React",
-        "Capacitor",
-        "JavaScript"
-      ],
+      "id": "bodega-stock",
+      "title": "Bodega Stock",
+      "category": "Gestión de inventario",
+      "summary": "Una plataforma de stock para acompañar el movimiento diario entre depósito y punto de venta, desde computadora o celular.",
+      "description": "Sistema de gestión de stock para bodega o distribuidora, con aplicaciones para escritorio, navegador y Android.",
+      "stack": ["React", "Capacitor", "Node.js"],
       "demoUrl": "",
       "repoUrl": "",
       "featured": true,
       "order": 6,
-      "images": [
-        "images/multicam-1.png",
-        "images/multicam-2.png"
-      ],
-      "image": "images/multicam-1.png"
+      "images": ["images/stock-1.png", "images/stock-2.png", "images/stock-3.png"],
+      "image": "images/stock-1.png"
     },
     {
-      "id": "aulamedia",
-      "title": "Aula Media",
-      "summary": "App de escritorio para docentes: prepara material audiovisual para la clase (video, audio y subtítulos) y lo organiza por carpetas listas para usar offline.",
-      "description": "Herramienta Electron pensada para el aula: permite armar y guardar material audiovisual didáctico —video, audio o subtítulos— y ordenarlo por carpetas según materia, unidad o clase. Facilita tener el contenido disponible offline, bien estructurado y listo para proyectar o compartir con el grupo.",
-      "stack": [
-        "Electron",
-        "JavaScript"
-      ],
+      "id": "conciliacion",
+      "title": "Conciliación bancaria",
+      "category": "Sistema empresarial",
+      "summary": "Una herramienta para cruzar movimientos bancarios y registros contables con más claridad y menos trabajo manual.",
+      "description": "Sistema empresarial para conciliación bancaria, desarrollado con Java, Spring Boot y una interfaz web.",
+      "stack": ["Java", "Spring Boot", "React", "SQL"],
       "demoUrl": "",
       "repoUrl": "",
       "featured": true,
       "order": 7,
-      "images": [
-        "images/aulamedia-1.png",
-        "images/aulamedia-2.png"
-      ],
-      "image": "images/aulamedia-1.png"
-    },
-    {
-      "id": "miagenda",
-      "title": "miAgenda",
-      "summary": "Agenda móvil en React Native: eventos con imágenes adjuntas, notificaciones y alarmas programables, bloc de notas y personalización de colores o fondo.",
-      "description": "Aplicación Android hecha con React Native para organizar el día a día. Permite crear eventos con imágenes adjuntas, programar notificaciones y alarmas, llevar un bloc de notas y personalizar la apariencia con colores o imagen de fondo. Pensada para uso cotidiano, offline y con recordatorios a tiempo.",
-      "stack": [
-        "React Native",
-        "Android"
-      ],
-      "demoUrl": "",
-      "repoUrl": "",
-      "featured": true,
-      "order": 8,
-      "images": [
-        "images/miagenda-1.jpeg",
-        "images/miagenda-2.jpeg",
-        "images/miagenda-3.jpeg"
-      ],
-      "image": "images/miagenda-1.jpeg"
-    },
-    {
-      "id": "malestar",
-      "title": "Dr Malestar — sitio oficial",
-      "summary": "Sitio oficial de la banda con área pública para fans y panel de administración con login: desde ahí se publican shows, fotos y novedades sin tocar código.",
-      "description": "Web para Dr Malestar con dos caras: la página pública muestra identidad, galería, fechas y redes; y una sección de admin protegida con login permite cargar y publicar contenido de forma autónoma, manteniendo el sitio siempre actualizado.",
-      "stack": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "demoUrl": "https://drmalestar.netlify.app/",
-      "repoUrl": "",
-      "featured": false,
-      "order": 9,
-      "images": [
-        "images/malestar.png",
-        "images/malestar-2.png",
-        "images/malestar-3.png"
-      ],
-      "image": "images/malestar.png"
+      "images": []
     }
   ]
 }

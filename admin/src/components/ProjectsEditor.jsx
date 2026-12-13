@@ -2,6 +2,7 @@ function emptyProject() {
   return {
     id: `project-${Date.now()}`,
     title: 'Nuevo proyecto',
+    category: 'Desarrollo a medida',
     summary: '',
     description: '',
     stack: [],
@@ -143,8 +144,8 @@ export default function ProjectsEditor({ projects, setProjects, onSave, setStatu
           </label>
         </div>
         <p className="muted">
-          Hasta 3 imágenes por proyecto: en la web se van rotando con fade. Subilas o dejá los
-          archivos en <code>content/images/</code>.
+          Agregá una categoría y hasta 3 capturas por proyecto. Si todavía no hay imágenes, la web
+          muestra una vista conceptual; cuando hay varias, se pueden recorrer desde la tarjeta.
         </p>
       </div>
 
@@ -186,6 +187,13 @@ export default function ProjectsEditor({ projects, setProjects, onSave, setStatu
                   <input
                     value={project.title}
                     onChange={(e) => updateProject(index, { title: e.target.value })}
+                  />
+                </label>
+                <label>
+                  Categoría
+                  <input
+                    value={project.category || ''}
+                    onChange={(e) => updateProject(index, { category: e.target.value })}
                   />
                 </label>
                 <label>
