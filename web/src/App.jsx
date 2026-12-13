@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
+import Console from './components/Console'
 import Loader from './components/Loader'
-import PortfolioPage from './components/PortfolioPage'
 
 async function loadContent() {
   const bust = `t=${Date.now()}`
@@ -50,11 +50,5 @@ export default function App() {
   if (error) return <Loader error={error} />
   if (!data) return <Loader message="Cargando" />
 
-  return (
-    <PortfolioPage
-      profile={data.profile}
-      projectsData={data.projectsData}
-      skillsData={data.skillsData}
-    />
-  )
+  return <Console profile={data.profile} projectsData={data.projectsData} skillsData={data.skillsData} />
 }

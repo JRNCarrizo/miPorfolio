@@ -1,6 +1,6 @@
 # Portfolio — Jorge R. N. Carrizo
 
-Sitio público en **React + Vite** y panel local **Electron** para editar contenido y publicarlo en Netlify vía GitHub (sin servidor ni base de datos). La portada presenta servicios de desarrollo a medida y una selección visual de proyectos; las capturas se recorren desde cada tarjeta y los proyectos sin imágenes usan una vista conceptual.
+Sitio público en **React + Vite** y panel local **Electron** para editar contenido y publicarlo en Netlify vía GitHub (sin servidor ni base de datos).
 
 ## Estructura
 
@@ -60,10 +60,7 @@ El push usa tu configuración local (SSH o Git Credential Manager). Si falla el 
 | `content/skills.json` | Stack / habilidades |
 | `content/images/` | Fotos de perfil y proyectos |
 
-## Presentación de proyectos
-
-Cada proyecto se define en `content/projects.json` y se puede editar desde el panel. El campo **Categoría** y el **Resumen** aparecen en la tarjeta; podés subir hasta tres capturas desde el panel para que quien visita el portfolio recorra las pantallas. Los proyectos sin capturas muestran una vista conceptual hasta que agregues imágenes reales. El sitio no enlaza ni publica el código fuente.
-
 ## Contacto
 
-La portada invita a conversar por WhatsApp y muestra el email de contacto. Los datos se editan en `content/profile.json` o desde el admin.
+La sección de contacto muestra WhatsApp, email, Instagram y LinkedIn (sin formulario).
+Los datos se editan en `content/profile.json` o desde el admin.
