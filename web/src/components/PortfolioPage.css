@@ -410,6 +410,7 @@ body::before {
 }
 
 .firm .hero__actions .cta,
+.firm .contact__actions .cta,
 .firm .cta--nav {
   gap: 10px;
   border: 1px solid rgba(186, 210, 255, 0.42);
@@ -420,7 +421,8 @@ body::before {
   box-shadow: 0 0 22px rgba(37, 99, 235, 0.16);
 }
 
-.firm .hero__actions .cta {
+.firm .hero__actions .cta,
+.firm .contact__actions .cta {
   min-height: 48px;
   padding: 0 18px;
 }
@@ -435,6 +437,7 @@ body::before {
 }
 
 .firm .hero__actions .cta i,
+.firm .contact__actions .cta i,
 .firm .cta--nav i {
   width: 8px;
   height: 8px;
@@ -447,6 +450,7 @@ body::before {
 }
 
 .firm .hero__actions .cta:hover,
+.firm .contact__actions .cta:hover,
 .firm .cta--nav:hover {
   border-color: #e8eefc;
   background: rgba(37, 99, 235, 0.42);
@@ -455,18 +459,21 @@ body::before {
 }
 
 .firm .hero__actions .cta:hover i,
+.firm .contact__actions .cta:hover i,
 .firm .cta--nav:hover i {
   transform: none;
 }
 
-.firm .hero__actions .cta--quiet {
+.firm .hero__actions .cta--quiet,
+.firm .contact__actions .cta--quiet {
   background: transparent;
   color: #e8eefc;
   box-shadow: none;
   border-color: rgba(157, 183, 255, 0.32);
 }
 
-.firm .hero__actions .cta--quiet:hover {
+.firm .hero__actions .cta--quiet:hover,
+.firm .contact__actions .cta--quiet:hover {
   background: rgba(157, 183, 255, 0.08);
   border-color: #d7e6ff;
   color: #fff;
