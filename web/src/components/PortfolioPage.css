@@ -409,6 +409,70 @@ body::before {
   font-size: 14px;
 }
 
+.firm .hero__actions .cta,
+.firm .cta--nav {
+  gap: 10px;
+  border: 1px solid rgba(186, 210, 255, 0.42);
+  border-radius: 12px;
+  background:
+    linear-gradient(180deg, rgba(80, 130, 255, 0.28), rgba(21, 94, 239, 0.12));
+  color: #fff;
+  box-shadow: 0 0 22px rgba(37, 99, 235, 0.16);
+}
+
+.firm .hero__actions .cta {
+  min-height: 48px;
+  padding: 0 18px;
+}
+
+.firm .cta--nav {
+  min-height: 36px;
+  gap: 8px;
+  padding: 0 12px;
+  font-size: 13px;
+  background: rgba(21, 94, 239, 0.16);
+  box-shadow: none;
+}
+
+.firm .hero__actions .cta i,
+.firm .cta--nav i {
+  width: 8px;
+  height: 8px;
+  border-radius: 0;
+  background: #fff;
+  color: transparent;
+  font-size: 0;
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+  filter: drop-shadow(0 0 5px #9db7ff);
+}
+
+.firm .hero__actions .cta:hover,
+.firm .cta--nav:hover {
+  border-color: #e8eefc;
+  background: rgba(37, 99, 235, 0.42);
+  box-shadow: 0 0 26px rgba(90, 150, 255, 0.32);
+  color: #fff;
+}
+
+.firm .hero__actions .cta:hover i,
+.firm .cta--nav:hover i {
+  transform: none;
+}
+
+.firm .hero__actions .cta--quiet {
+  background: transparent;
+  color: #e8eefc;
+  box-shadow: none;
+  border-color: rgba(157, 183, 255, 0.32);
+}
+
+.firm .hero__actions .cta--quiet:hover {
+  background: rgba(157, 183, 255, 0.08);
+  border-color: #d7e6ff;
+  color: #fff;
+  box-shadow: none;
+}
+
 .world {
   position: relative;
   width: min(620px, 100%);
